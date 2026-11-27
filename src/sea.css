@@ -1,0 +1,12 @@
+.voyage-picture {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: #1f3939;
+}
+.voyage-picture canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
